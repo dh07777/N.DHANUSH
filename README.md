@@ -1,59 +1,71 @@
-<!-- ====================================================== -->
-<!--                 DHANUSH N - GITHUB PROFILE              -->
-<!-- ====================================================== -->
+<!-- ========================================================= -->
+<!--                  DHANUSH N | GITHUB PROFILE               -->
+<!-- ========================================================= -->
 
 <div align="center">
 
-<!-- Responsive Banner -->
+<!-- ================= HEADER BANNER ================= -->
+
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Solutions%20with%20Code&descSize=17&descAlignY=58&animation=fadeIn">
-  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Solutions%20with%20Code&descSize=17&descAlignY=58&animation=fadeIn">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=65&fontColor=ffffff&fontAlignY=38&desc=Building%20Intelligent%20Solutions%20with%20Code&descSize=17&descAlignY=58&animation=fadeIn" alt="GitHub Profile Banner"/>
+  <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Innovator&descSize=17&descAlignY=58&animation=fadeIn">
+  <source media="(prefers-color-scheme: light)" srcset="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Innovator&descSize=17&descAlignY=58&animation=fadeIn">
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=220&section=header&text=DHANUSH%20N&fontSize=60&fontColor=ffffff&fontAlignY=38&desc=Developer%20%7C%20AI%20Enthusiast%20%7C%20Innovator&descSize=17&descAlignY=58&animation=fadeIn" alt="DHANUSH N Banner">
 </picture>
 
 # Hey there, I'm DHANUSH N 👋
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=700&lines=Computer+Science+Engineering+Student;Python+Full-Stack+Developer;AI+%26+Machine+Learning+Enthusiast;Building+Real-World+Software+Solutions;Always+Learning.+Always+Building." alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=3000&pause=1000&color=EF93C4&center=true&vCenter=true&width=750&lines=Computer+Science+Engineering+Student;Python+Full+Stack+Developer;Artificial+Intelligence+Enthusiast;Machine+Learning+%26+Data+Science;Building+Innovative+Software+Solutions" alt="Typing Animation">
 
-<br/>
+<br>
 
-[![GitHub followers](https://img.shields.io/github/followers/dh07777?style=for-the-badge&logo=github&label=Followers&color=EF93C4&labelColor=1A1A1A)](https://github.com/dh07777)
-[![GitHub Stars](https://img.shields.io/github/stars/dh07777?style=for-the-badge&logo=github&label=Stars&color=F8BBD0&labelColor=1A1A1A)](https://github.com/dh07777?tab=repositories)
-![Profile Views](https://komarev.com/ghpvc/?username=dh07777&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS)
+<a href="https://github.com/dh07777">
+  <img src="https://img.shields.io/github/followers/dh07777?style=for-the-badge&logo=github&label=Followers&color=EF93C4&labelColor=222222" alt="GitHub Followers">
+</a>
 
-<br/>
+<a href="https://github.com/dh07777?tab=repositories">
+  <img src="https://img.shields.io/github/stars/dh07777?style=for-the-badge&logo=github&label=Stars&color=F8BBD0&labelColor=222222" alt="GitHub Stars">
+</a>
 
-**Turning ideas into intelligent, scalable and meaningful digital experiences.**
+<img src="https://komarev.com/ghpvc/?username=dh07777&style=for-the-badge&color=FF69B4&label=PROFILE+VIEWS" alt="Profile Views">
+
+<br><br>
+
+**Passionate about technology, intelligent systems and building impactful solutions.**
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+<!-- ================= ABOUT ME ================= -->
+
+<h2 align="center">👨‍💻 About Me</h2>
 
 <table>
 <tr>
 <td width="65%" valign="middle">
 
-### Hello, I'm DHANUSH N!
+### Hello! I'm DHANUSH N.
 
-I'm a passionate **Computer Science Engineering student** interested in building innovative software applications and intelligent systems.
+I'm a Computer Science Engineering student passionate about software development, Artificial Intelligence and Machine Learning.
 
-- 🎓 Pursuing B.E. in Computer Science Engineering.
-- 💻 Interested in Python Full-Stack Development.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 🧠 Interested in Data Science and Problem Solving.
-- 🚀 Building advanced, real-world software projects.
-- 📚 Continuously learning emerging technologies.
-- 🎯 Focused on becoming a skilled Software Engineer.
+- 🎓 B.E. Computer Science Engineering
+- 💻 Interested in Python Full-Stack Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 📊 Interested in Data Science and Analytics
+- 🚀 Developing advanced real-world projects
+- 🧠 Passionate about problem-solving and innovation
+- 📚 Always learning new technologies
+- 🎯 Aspiring Software Engineer
 
-**My Goal:** To develop impactful technology that solves real-world problems through creativity, engineering and innovation.
+**My Mission**
+
+To transform creative ideas into intelligent, scalable and meaningful software solutions that solve real-world problems.
 
 </td>
 
 <td width="35%" align="center" valign="middle">
 
-<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Developer Coding Animation"/>
+<img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="100%" alt="Coding Animation">
 
 </td>
 </tr>
@@ -61,149 +73,175 @@ I'm a passionate **Computer Science Engineering student** interested in building
 
 ---
 
-## 🛠️ Tech Stack & Tools
+<!-- ================= TECH STACK ================= -->
+
+<h2 align="center">🛠️ Tech Stack & Technologies</h2>
 
 <div align="center">
 
 ### Programming Languages
 
-<img src="https://skillicons.dev/icons?i=python,c,java,js,ts&theme=light" alt="Programming Languages"/>
+<img src="https://skillicons.dev/icons?i=python,c,java,js,ts" alt="Programming Languages">
 
 ### Frontend Development
 
-<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind&theme=light" alt="Frontend Technologies"/>
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind" alt="Frontend Technologies">
 
 ### Backend Development
 
-<img src="https://skillicons.dev/icons?i=python,flask,fastapi&theme=light" alt="Backend Technologies"/>
+<img src="https://skillicons.dev/icons?i=flask,fastapi,nodejs" alt="Backend Technologies">
 
-### Database & Data Science
+### Database Technologies
 
-<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,mongodb,numpy,pandas&theme=light" alt="Database and Data Science"/>
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,postgres,mongodb" alt="Database Technologies">
 
 ### AI & Machine Learning
 
-<img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch&theme=light" alt="AI and Machine Learning"/>
+<img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn" alt="AI and Machine Learning">
 
 ### Development Tools
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,pycharm,postman,linux&theme=light" alt="Development Tools"/>
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,linux,pycharm" alt="Development Tools">
 
 </div>
 
 ---
 
-## 📊 GitHub Statistics
+<!-- ================= GITHUB STATISTICS ================= -->
+
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
 ### GitHub Overview
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dh07777&show_icons=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=808080&ring_color=F8BBD0&include_all_commits=true" alt="GitHub Statistics"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=dh07777&show_icons=true&include_all_commits=true&hide_border=true&bg_color=00000000&title_color=EF93C4&icon_color=FF69B4&text_color=999999&cache_seconds=86400" alt="GitHub Statistics">
 
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dh07777&layout=compact&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=808080" alt="Top Languages"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dh07777&layout=compact&langs_count=8&hide_border=true&bg_color=00000000&title_color=EF93C4&text_color=999999&cache_seconds=86400" alt="Top Languages">
 
-<br/><br/>
+<br><br>
 
 ### 🔥 GitHub Contribution Streak
 
-<img width="75%" src="https://streak-stats.demolab.com?user=dh07777&theme=transparent&hide_border=true&ring=FF69B4&fire=EF93C4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=999999&currStreakNum=FF69B4&sideNums=EF93C4" alt="GitHub Streak Statistics"/>
+<img width="75%" src="https://streak-stats.demolab.com?user=dh07777&theme=transparent&hide_border=true&border_radius=10&ring=FF69B4&fire=EF93C4&currStreakLabel=EF93C4&sideLabels=F8BBD0&dates=999999&currStreakNum=FF69B4&sideNums=EF93C4" alt="GitHub Contribution Streak">
 
-<br/><br/>
+<br><br>
 
 ### 📈 Contribution Activity Graph
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dh07777&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&area_color=EF93C4&hide_border=true&custom_title=My%20Contribution%20Activity" alt="GitHub Activity Graph"/>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=dh07777&bg_color=00000000&color=EF93C4&line=FF69B4&point=F8BBD0&area=true&hide_border=true&custom_title=GitHub%20Contribution%20Activity" alt="GitHub Activity Graph">
 
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+<!-- ================= CONTRIBUTION SNAKE ================= -->
+
+<h2 align="center">🐍 Contribution Snake</h2>
 
 <div align="center">
 
-<!--
-GitHub Action Setup:
-Create .github/workflows/snake.yml
-
-Generate the contribution snake SVG and push it
-to the output branch using Platane/snk.
--->
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dh07777/dh07777/output/github-contribution-grid-snake-dark.svg">
+
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dh07777/dh07777/output/github-contribution-grid-snake.svg">
-  <img alt="GitHub Contribution Snake Animation" src="https://raw.githubusercontent.com/dh07777/dh07777/output/github-contribution-grid-snake.svg" width="100%"/>
+
+  <img src="https://raw.githubusercontent.com/dh07777/dh07777/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub Contribution Snake">
 </picture>
 
 </div>
 
+<!--
+GITHUB ACTION REQUIRED:
+
+Create:
+.github/workflows/snake.yml
+
+Configure GitHub Actions with write permissions.
+Run the workflow to generate the SVG files
+and publish them to the output branch.
+-->
+
 ---
 
-## 🚀 Featured Projects
+<!-- ================= FEATURED PROJECTS ================= -->
+
+<h2 align="center">🚀 Featured Projects</h2>
 
 <div align="center">
 
-<a href="https://github.com/dh07777/GeoSentinel-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dh07777&repo=GeoSentinel-AI&theme=transparent&hide_border=true&title_color=EF93C4&text_color=808080&icon_color=FF69B4" />
+<a href="https://github.com/dh07777?tab=repositories">
+  <img src="https://img.shields.io/badge/Explore-My%20Repositories-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="Explore Repositories">
 </a>
 
-<a href="https://github.com/dh07777/Predictive-Maintenance-and-Industrial-Anomaly-Detection-AI">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dh07777&repo=Predictive-Maintenance-and-Industrial-Anomaly-Detection-AI&theme=transparent&hide_border=true&title_color=EF93C4&text_color=808080&icon_color=FF69B4" />
-</a>
+<br><br>
 
-<a href="https://github.com/dh07777/Adaptive-Multilingual-Spam-and-Phishing-Email-Detection">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=dh07777&repo=Adaptive-Multilingual-Spam-and-Phishing-Email-Detection&theme=transparent&hide_border=true&title_color=EF93C4&text_color=808080&icon_color=FF69B4" />
-</a>
+Explore my repositories to discover my software development, Artificial Intelligence, Machine Learning and Full-Stack projects.
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+<!-- ================= CONNECT WITH ME ================= -->
+
+<h2 align="center">🌐 Connect With Me</h2>
 
 <div align="center">
 
-I'm always interested in connecting with developers, collaborating on projects and exploring new opportunities.
+I'm always open to connecting with developers, sharing ideas, collaborating on projects and exploring exciting opportunities.
 
-<br/>
+<br><br>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME/" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="https://x.com/YOUR-X-USERNAME" target="_blank">
-  <img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X"/>
-</a>
-<a href="https://www.instagram.com/YOUR-INSTAGRAM-USERNAME/" target="_blank">
-  <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-</a>
-<a href="https://www.tiktok.com/@YOUR-TIKTOK-USERNAME" target="_blank">
-  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok"/>
-</a>
-<a href="https://www.youtube.com/@YOUR-YOUTUBE-CHANNEL" target="_blank">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/>
-</a>
-<a href="mailto:YOUR-EMAIL@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+<a href="https://github.com/dh07777" target="_blank">
+  <img src="https://img.shields.io/badge/GitHub-Follow-EF93C4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
 </a>
 
-<br/><br/>
+<a href="https://www.linkedin.com/in/n-dhanush-565841300/" target="_blank">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-EF93C4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
 
-### 💬 Let's Build Something Extraordinary Together!
+<a href="https://www.instagram.com/itzz_mee_dhanush/" target="_blank">
+  <img src="https://img.shields.io/badge/Instagram-Follow-FF69B4?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram">
+</a>
+
+<a href="mailto:dhanushn158@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-Contact-F8BBD0?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+</a>
+
+<a href="https://x.com/YOUR_X_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/X-Follow-FF69B4?style=for-the-badge&logo=x&logoColor=white" alt="X">
+</a>
+
+<a href="https://www.tiktok.com/@YOUR_TIKTOK_USERNAME" target="_blank">
+  <img src="https://img.shields.io/badge/TikTok-Follow-EF93C4?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok">
+</a>
+
+<a href="https://www.youtube.com/@YOUR_YOUTUBE_CHANNEL" target="_blank">
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-F8BBD0?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube">
+</a>
+
+<br><br>
+
+**💗 Let's connect, collaborate and build something extraordinary!**
 
 </div>
 
 ---
 
+<!-- ================= FOOTER ================= -->
+
 <div align="center">
 
-### ✨ Thanks for Visiting My Profile!
+### ✨ Thanks for Visiting My GitHub Profile!
 
-**Code • Create • Innovate • Repeat**
+**Code • Learn • Build • Innovate**
 
-<br/>
+<br>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,50:F8BBD0,100:EF93C4&height=120&section=footer&animation=fadeIn" width="100%" alt="Pink Waving Footer"/>
+*Let's create something extraordinary together.*
+
+<br>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FF69B4&height=130&section=footer&animation=fadeIn" width="100%" alt="Pink Waving Footer">
 
 </div>
